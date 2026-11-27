@@ -235,3 +235,30 @@ body.m-mode .example-list{font-size:15px}
   .m-chev{transition:none}
 }
 
+
+/* ITSoppSTUDCORP — ergonomie du mindmap et des panneaux */
+:root{--muted:#587178;--line:#b4c9cc}
+button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}
+button,.m-cat-head,.m-point,.panel-close,.map-control-button{touch-action:manipulation}
+.button,.icon-button,.map-control-button{min-height:44px}
+.help,.legend,.footer-note,.panel-help{color:#536b71;line-height:1.6}
+.node-meta,.m-cat-meta,.m-point-meta,.m-center-meta{color:#526a70;font-size:12px;line-height:1.45}
+.m-cat-head{min-height:60px;padding:11px 15px}
+.m-point{min-height:58px;padding:10px 13px}
+.m-point-meta{font-size:11.5px}
+.example-panel{overscroll-behavior:contain}
+@media(min-width:761px){
+  .app{min-height:100dvh}
+  .topbar{padding-inline:clamp(18px,2.5vw,38px)}
+  .workspace{min-height:0}
+}
+@media(max-width:760px){
+  .topbar{position:sticky;top:0;z-index:30}
+  .nav{gap:5px}
+  .nav button{min-height:58px;font-size:11px}
+  .help,.legend{font-size:12px}
+  .footer-note{font-size:11px}
+  .map-controls button{min-width:44px;min-height:44px}
+  body.m-mode .example-panel{max-height:min(78dvh,720px);padding:20px 17px calc(24px + env(safe-area-inset-bottom))}
+  body.m-mode .example-text,body.m-mode .example-list{font-size:16px;line-height:1.65}
+}
