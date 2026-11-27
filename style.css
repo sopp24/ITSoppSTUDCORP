@@ -262,3 +262,7 @@ button,.m-cat-head,.m-point,.panel-close,.map-control-button{touch-action:manipu
   body.m-mode .example-panel{max-height:min(78dvh,720px);padding:20px 17px calc(24px + env(safe-area-inset-bottom))}
   body.m-mode .example-text,body.m-mode .example-list{font-size:16px;line-height:1.65}
 }
+
+
+/* ITSoppSTUDCORP — cibles tactiles iOS */
+.panel-close{width:44px;height:44px;min-width:44px;min-height:44px}
