@@ -125,3 +125,12 @@ button,.chip,.btn,.fab,.nav button{touch-action:manipulation;-webkit-tap-highlig
   .sheet{max-height:90dvh;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
   .screens{scrollbar-gutter:stable}
 }
+
+
+/* Maquettes EcoSTUD / MediSTUD : encoche iOS en portrait et paysage. */
+@media(max-width:480px){
+  .head{padding-top:calc(14px + env(safe-area-inset-top,0px))}
+}
+@media(max-height:520px) and (pointer:coarse){
+  .head{padding-top:calc(8px + env(safe-area-inset-top,0px))}
+}
