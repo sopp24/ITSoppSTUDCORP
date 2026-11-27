@@ -107,3 +107,21 @@ input,select{width:100%;padding:10px;border:1px solid #cadbdd;border-radius:10px
 @media(max-width:520px){.sopp-home-float{width:54px;height:54px;bottom:max(10px,env(safe-area-inset-bottom))}}
 @media(prefers-reduced-motion:reduce){.sopp-home-float{transition:none}}
 .screens{padding-bottom:84px}
+
+/* Maquettes EcoSTUD / MediSTUD — confort tactile et panneaux lisibles */
+:root{scroll-padding-top:12px}
+button,.chip,.btn,.fab,.nav button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn,.chip{min-height:44px}
+.row{line-height:1.55}
+.sheet{overscroll-behavior:contain}
+@media(min-width:481px) and (pointer:fine){
+  .phone{width:min(100%,760px);max-width:760px}
+  .screens{scrollbar-gutter:stable}
+}
+@media(max-width:480px){
+  .strip{min-height:48px}
+  .strip a{min-height:42px;display:inline-flex;align-items:center}
+  .nav button{min-height:58px;font-size:11px}
+  .sheet{max-height:90dvh;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+  .screens{scrollbar-gutter:stable}
+}
